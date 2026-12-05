@@ -1,102 +1,38 @@
-# Naija Kitchen
+# Todo List
 
+A Todo List application built as part of The Odin Project's Full Stack JavaScript curriculum.
 
 ## Project Overview
 
+The application allows users to organise tasks into projects, manage individual todos, and save their information using browser localStorage.
 
-## Features
+## Planned Features
 
-
-## Menu Categories
-
-
+- Create and manage multiple projects.
+- Create todos and assign them to projects.
+- View all todos or todos within a selected project.
+- View and edit todo details.
+- Delete todos.
+- Mark todos as complete.
+- Persist application data using localStorage.
 
 ## Technologies
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+- HTML
+- CSS
+- JavaScript (ES6 Modules)
 - Webpack
-- npm
-- Git and GitHub
-
-## Project Structure
-n
-├── webpack.config.js
-└── README.md
-```Naija-Kitchen/
-├── src/
-│   ├── assets/
-│   │   └── images/
-│   ├── modules/
-│   │   ├── contact.js
-│   │   ├── home.js
-│   │   ├── menu-data.js
-│   │   ├── menu.js
-│   │   ├── navigation.js
-│   │   └── page-load.js
-│   │
-│   ├── index.js
-│   ├── style.css
-│   └── template.html
-│
-├── webpack.config.js
-├── package.json
-├── package-lock.json
-└── .gitignore
-
-## Development Tools
-
-Webpack will be used to:
-
-- Bundle JavaScript modules and their dependencies.
-- Process CSS files using loaders.
-- Manage image assets.
-- Generate the final HTML file.
-- Provide a local development server.
-- Support debugging through source maps.
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-
-### Installation
-
-Clone the repository:
-
-```bash
-git clone <your-repository-url>
-```
-
-Navigate into the project directory:
-
-```bash
-cd 
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-### Running the Project
-
-
+- localStorage
 
 ## Learning Objectives
 
+- Practise Object-Oriented Programming.
+- Apply encapsulation, composition, and abstraction.
+- Use ES6 modules to organise application code.
+- Separate application logic from DOM manipulation.
+- Work with JSON and localStorage.
+- Practise Git and GitHub workflows.
+
 ## Project Status
 
-🚧 **In Development**
-
-This project is being developed as part of The Odin Project curriculum.
-
-## Author
-
-**Edeh Ifeanyi Maligue**
-
-GitHub: [@Edehify](https://github.com/Edehify)
+Planning and repository setup.
